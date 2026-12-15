@@ -1,0 +1,6 @@
+@AudioPool.WebApi_HostAddress = http://localhost:5188
+
+GET {{AudioPool.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
